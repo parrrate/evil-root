@@ -1,0 +1,6 @@
+[package]
+name = "evil-root"
+version = "0.0.0-a.0"
+edition = "2024"
+
+[dependencies]
